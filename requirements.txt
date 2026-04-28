@@ -1,0 +1,7 @@
+sentence-transformers>=2.5
+faiss-cpu>=1.8
+numpy
+pandas
+tqdm
+pytest
+jupyter

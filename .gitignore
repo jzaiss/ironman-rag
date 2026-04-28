@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments (in case you ever use venv inside the project)
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Generated data — can always be regenerated
+data/processed/
+
+# Raw data — see README for how to acquire (DELETE THIS LINE if committing)
+data/raw/
